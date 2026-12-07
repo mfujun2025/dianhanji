@@ -30,13 +30,13 @@
 <a class="dhj-card" href="@BASE@/articles/welder-complete-guide">
   <p class="t">电焊机完全指南：原理、类型、参数、场景、保养与趋势</p>
   <p class="d">从焊接原理与五大机型，到参数选购、场景操作、保养排故与行业趋势，一篇讲透电焊机。</p>
-  <p class="m">2026-09-29 · 选型与参数 · 约 4638 字 →</p>
+  <p class="m">2026-09-29 · 选型与参数 · 约 4726 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/how-to-choose-welder">
   <p class="t">电焊机怎么选？按板厚、材质、供电三步定机型</p>
   <p class="d">从母材与板厚到工艺与机型的完整决策路径，含四类工艺对比表与供电核对清单。</p>
-  <p class="m">2026-09-28 · 选型与参数 · 约 1170 字 →</p>
+  <p class="m">2026-09-28 · 选型与参数 · 约 1247 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-parameters">
@@ -76,7 +76,7 @@
 <a class="dhj-card" href="@BASE@/articles/maintenance-guide">
   <p class="t">电焊机保养周期表：多久清灰、多久查线、多久通电驱潮</p>
   <p class="d">按班次/每周/每月/每季度列清保养项，附长期停用设备与粉尘环境的处理办法。</p>
-  <p class="m">2026-09-28 · 使用与维护 · 约 1350 字 →</p>
+  <p class="m">2026-09-28 · 使用与维护 · 约 1447 字 →</p>
 </a>
 
 </div>
