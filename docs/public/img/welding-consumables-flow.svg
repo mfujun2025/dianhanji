@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t">
+  <title id="t">焊条型号选用六步流程</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="360" class="bg"/>
+  <text x="400" y="30" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊条型号怎么选 · 六步决策链</text>
+
+  <g>
+    <rect x="30" y="60" width="235" height="76" rx="8" class="node-hl"/>
+    <text x="147" y="84" text-anchor="middle" class="lbl">① 确认母材</text>
+    <text x="147" y="104" text-anchor="middle" class="sub">Q235 / Q345 / 304 / 铸铁？</text>
+    <text x="147" y="122" text-anchor="middle" class="sub">同钢还是异种钢接头</text>
+  </g>
+  <g>
+    <rect x="282" y="60" width="235" height="76" rx="8" class="node"/>
+    <text x="399" y="84" text-anchor="middle" class="lbl">② 定强度与成分方向</text>
+    <text x="399" y="104" text-anchor="middle" class="sub">等强度：不低于母材即可</text>
+    <text x="399" y="122" text-anchor="middle" class="sub">不锈钢按成分匹配</text>
+  </g>
+  <g>
+    <rect x="534" y="60" width="235" height="76" rx="8" class="node"/>
+    <text x="651" y="84" text-anchor="middle" class="lbl">③ 定药皮类型</text>
+    <text x="651" y="104" text-anchor="middle" class="sub">一般结构 → 酸性 J422</text>
+    <text x="651" y="122" text-anchor="middle" class="sub">重要 / 低温 → 碱性 J506/J507</text>
+  </g>
+
+  <path d="M265,98 H280" class="arrow"/>
+  <path d="M517,98 H532" class="arrow"/>
+
+  <g>
+    <rect x="30" y="160" width="235" height="76" rx="8" class="node"/>
+    <text x="147" y="184" text-anchor="middle" class="lbl">④ 确认电焊机能力</text>
+    <text x="147" y="204" text-anchor="middle" class="sub">交流机不能用 J507</text>
+    <text x="147" y="222" text-anchor="middle" class="sub">电流与工艺是否支持</text>
+  </g>
+  <g>
+    <rect x="282" y="160" width="235" height="76" rx="8" class="node"/>
+    <text x="399" y="184" text-anchor="middle" class="lbl">⑤ 定规格与工艺参数</text>
+    <text x="399" y="204" text-anchor="middle" class="sub">直径按板厚，电流按位置</text>
+    <text x="399" y="222" text-anchor="middle" class="sub">碱性 350~400℃ 烘 1~2h</text>
+  </g>
+  <g>
+    <rect x="534" y="160" width="235" height="76" rx="8" class="node-hl"/>
+    <text x="651" y="184" text-anchor="middle" class="lbl">⑥ 验收与试焊</text>
+    <text x="651" y="204" text-anchor="middle" class="sub">查质证书与外观、必要时复验</text>
+    <text x="651" y="222" text-anchor="middle" class="sub">试板验证后再上工件</text>
+  </g>
+
+  <path d="M265,198 H280" class="arrow"/>
+  <path d="M517,198 H532" class="arrow"/>
+  <path d="M651,136 V158" class="arrow"/>
+
+  <text x="400" y="274" text-anchor="middle" style="font:700 13px system-ui;fill:#2c3e50">常用母材与焊材组合</text>
+  <g>
+    <rect x="40" y="290" width="168" height="54" rx="8" class="node"/>
+    <text x="124" y="312" text-anchor="middle" class="sub">Q235 → J422（E4303）</text>
+    <text x="124" y="330" text-anchor="middle" class="sub">酸性、交直流两用</text>
+  </g>
+  <g>
+    <rect x="228" y="290" width="168" height="54" rx="8" class="node"/>
+    <text x="312" y="312" text-anchor="middle" class="sub">Q345 → J507 / J502</text>
+    <text x="312" y="330" text-anchor="middle" class="sub">低氢、直流反接、需烘干</text>
+  </g>
+  <g>
+    <rect x="416" y="290" width="168" height="54" rx="8" class="node"/>
+    <text x="500" y="312" text-anchor="middle" class="sub">304 → A102 / ER308L</text>
+    <text x="500" y="330" text-anchor="middle" class="sub">成分匹配、抗晶间腐蚀</text>
+  </g>
+  <g>
+    <rect x="604" y="290" width="168" height="54" rx="8" class="node"/>
+    <text x="688" y="312" text-anchor="middle" class="sub">铸铁 → Z308 镍基</text>
+    <text x="688" y="330" text-anchor="middle" class="sub">小电流、断续焊</text>
+  </g>
+</svg>

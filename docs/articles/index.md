@@ -24,7 +24,7 @@
 <a class="dhj-card" href="@BASE@/articles/welding-consumables-guide">
   <p class="t">焊条型号怎么选？J422、J506、ER50-6 与母材匹配对照</p>
   <p class="d">焊条型号怎么选才不出错？本文讲清 GB/T 5117 型号与 J422、J507、A102 牌号的读法，酸性与碱性焊条怎么分、怎么烘，ER50-6 与 ER308L 焊丝怎么配保护气，附母材匹配表与常见问答。</p>
-  <p class="m">2026-12-10 · 选型与参数 · 约 6676 字 →</p>
+  <p class="m">2026-12-10 · 选型与参数 · 约 6723 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-purchase-guide">
@@ -36,19 +36,19 @@
 <a class="dhj-card" href="@BASE@/articles/welder-complete-guide">
   <p class="t">电焊机完全指南：原理、类型、参数、场景、保养与趋势</p>
   <p class="d">从焊接原理与五大机型，到参数选购、场景操作、保养排故与行业趋势，一篇讲透电焊机。</p>
-  <p class="m">2026-09-29 · 选型与参数 · 约 4726 字 →</p>
+  <p class="m">2026-09-29 · 选型与参数 · 约 4874 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/how-to-choose-welder">
   <p class="t">电焊机怎么选？按板厚、材质、供电三步定机型</p>
   <p class="d">从母材与板厚到工艺与机型的完整决策路径，含四类工艺对比表与供电核对清单。</p>
-  <p class="m">2026-09-28 · 选型与参数 · 约 1247 字 →</p>
+  <p class="m">2026-09-28 · 选型与参数 · 约 1267 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-parameters">
   <p class="t">电焊机参数怎么看？额定电流、负载持续率、空载电压详解</p>
   <p class="d">解释参数表里最容易看错的三个指标，说清「虚标电流」为什么普遍存在。</p>
-  <p class="m">2026-09-28 · 选型与参数 · 约 1202 字 →</p>
+  <p class="m">2026-09-28 · 选型与参数 · 约 1258 字 →</p>
 </a>
 
 </div>
@@ -62,7 +62,7 @@
 <a class="dhj-card" href="@BASE@/articles/weld-defects">
   <p class="t">常见焊接缺陷有哪些？气孔、飞溅、咬边的成因与对策</p>
   <p class="d">把车间最常见的 6 类焊接缺陷逐条拆开：现象、原因、当场怎么调、怎么预防。</p>
-  <p class="m">2026-09-28 · 焊接工艺 · 约 1327 字 →</p>
+  <p class="m">2026-09-28 · 焊接工艺 · 约 1385 字 →</p>
 </a>
 
 </div>
@@ -76,25 +76,25 @@
 <a class="dhj-card" href="@BASE@/articles/welder-safety-operation">
   <p class="t">电焊机安全操作规程：从持证上岗到收工断电的完整清单</p>
   <p class="d">电焊机安全操作规程到底包含哪些要求？本文按上岗前、接线、焊接中、收工四个阶段梳理，逐条讲清接地接零、漏电保护、一次线二次线长度、二次空载降压等硬要求，附 JGJ59-2011 依据与常见问答。</p>
-  <p class="m">2026-12-10 · 使用与维护 · 约 6873 字 →</p>
+  <p class="m">2026-12-10 · 使用与维护 · 约 6909 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welding-current-guide">
   <p class="t">电焊机电流怎么调？焊条直径、板厚与焊接位置的对照方法</p>
   <p class="d">电焊机电流调到多大合适？本文从焊条直径基准公式讲起，分板厚、焊接位置、药皮类型给出电流对照区间，附试焊微调三步法、常见误区和一问一答，帮你把电流旋钮从凭感觉调到有依据。</p>
-  <p class="m">2026-12-10 · 使用与维护 · 约 7088 字 →</p>
+  <p class="m">2026-12-10 · 使用与维护 · 约 7135 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-troubleshooting">
   <p class="t">电焊机故障排查手册：不通电、跳闸、不出弧怎么一步步查</p>
   <p class="d">电焊机不通电、合闸跳闸、有电不出弧、焊一会儿就停，分别该怎么查？本文按输入侧、保护机制、输出回路到内部电路的顺序，给出排查步骤、判断数值与安全边界，附施工现场六条硬要求。</p>
-  <p class="m">2026-12-03 · 使用与维护 · 约 4333 字 →</p>
+  <p class="m">2026-12-03 · 使用与维护 · 约 4379 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/maintenance-guide">
   <p class="t">电焊机保养周期表：多久清灰、多久查线、多久通电驱潮</p>
   <p class="d">按班次/每周/每月/每季度列清保养项，附长期停用设备与粉尘环境的处理办法。</p>
-  <p class="m">2026-09-28 · 使用与维护 · 约 1447 字 →</p>
+  <p class="m">2026-09-28 · 使用与维护 · 约 1492 字 →</p>
 </a>
 
 </div>

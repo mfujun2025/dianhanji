@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t">
+  <title id="t">电焊机安全操作四阶段流程</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="360" class="bg"/>
+  <text x="400" y="30" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">电焊机安全操作规程 · 四阶段闭环</text>
+
+  <g>
+    <rect x="30" y="60" width="170" height="110" rx="8" class="node-hl"/>
+    <text x="115" y="84" text-anchor="middle" class="lbl">① 上岗前</text>
+    <text x="115" y="105" text-anchor="middle" class="sub">持证上岗、证书有效</text>
+    <text x="115" y="123" text-anchor="middle" class="sub">面罩 / 阻燃服 / 绝缘鞋手套</text>
+    <text x="115" y="141" text-anchor="middle" class="sub">班前交底签字</text>
+    <text x="115" y="159" text-anchor="middle" class="sub">清场 10m、防雨通风</text>
+  </g>
+  <g>
+    <rect x="225" y="60" width="170" height="110" rx="8" class="node"/>
+    <text x="310" y="84" text-anchor="middle" class="lbl">② 接线配电</text>
+    <text x="310" y="105" text-anchor="middle" class="sub">安装验收签字</text>
+    <text x="310" y="123" text-anchor="middle" class="sub">保护零线单独设置</text>
+    <text x="310" y="141" text-anchor="middle" class="sub">一机一闸一漏一箱</text>
+    <text x="310" y="159" text-anchor="middle" class="sub">漏电 ≤30mA / 0.1s</text>
+  </g>
+  <g>
+    <rect x="420" y="60" width="170" height="110" rx="8" class="node"/>
+    <text x="505" y="84" text-anchor="middle" class="lbl">③ 焊接中</text>
+    <text x="505" y="105" text-anchor="middle" class="sub">一次线 ≤5m 且穿管</text>
+    <text x="505" y="123" text-anchor="middle" class="sub">二次线双线到位 ≤30m</text>
+    <text x="505" y="141" text-anchor="middle" class="sub">二次空载降压保护</text>
+    <text x="505" y="159" text-anchor="middle" class="sub">高处系安全带、容器双监护</text>
+  </g>
+  <g>
+    <rect x="615" y="60" width="170" height="110" rx="8" class="node-hl"/>
+    <text x="700" y="84" text-anchor="middle" class="lbl">④ 收工断电</text>
+    <text x="700" y="105" text-anchor="middle" class="sub">拉闸断电、开关箱上锁</text>
+    <text x="700" y="123" text-anchor="middle" class="sub">电缆归位、防雨罩完好</text>
+    <text x="700" y="141" text-anchor="middle" class="sub">清理焊渣与火种</text>
+    <text x="700" y="159" text-anchor="middle" class="sub">留守观察确认无阴燃</text>
+  </g>
+
+  <path d="M200,115 H223" class="arrow"/>
+  <path d="M395,115 H418" class="arrow"/>
+  <path d="M590,115 H613" class="arrow"/>
+
+  <text x="400" y="212" text-anchor="middle" style="font:700 13px system-ui;fill:#2c3e50">施工现场六条硬要求 · JGJ59-2011 3.19.3-5</text>
+  <g>
+    <rect x="40" y="228" width="115" height="86" rx="8" class="node"/>
+    <text x="97" y="252" text-anchor="middle" class="sub">（1）安装验收</text>
+    <text x="97" y="274" text-anchor="middle" class="sub">责任人签字</text>
+    <text x="97" y="296" text-anchor="middle" class="sub">确认</text>
+  </g>
+  <g>
+    <rect x="165" y="228" width="115" height="86" rx="8" class="node"/>
+    <text x="222" y="252" text-anchor="middle" class="sub">（2）保护零线</text>
+    <text x="222" y="274" text-anchor="middle" class="sub">单独设置</text>
+    <text x="222" y="296" text-anchor="middle" class="sub">装漏电保护</text>
+  </g>
+  <g>
+    <rect x="290" y="228" width="115" height="86" rx="8" class="node"/>
+    <text x="347" y="252" text-anchor="middle" class="sub">（3）二次空载</text>
+    <text x="347" y="274" text-anchor="middle" class="sub">降压保护</text>
+    <text x="347" y="296" text-anchor="middle" class="sub">装置</text>
+  </g>
+  <g>
+    <rect x="415" y="228" width="115" height="86" rx="8" class="node"/>
+    <text x="472" y="252" text-anchor="middle" class="sub">（4）一次线</text>
+    <text x="472" y="274" text-anchor="middle" class="sub">≤5m</text>
+    <text x="472" y="296" text-anchor="middle" class="sub">穿管保护</text>
+  </g>
+  <g>
+    <rect x="540" y="228" width="100" height="86" rx="8" class="node"/>
+    <text x="590" y="252" text-anchor="middle" class="sub">（5）二次线</text>
+    <text x="590" y="274" text-anchor="middle" class="sub">防水橡皮</text>
+    <text x="590" y="296" text-anchor="middle" class="sub">护套铜芯</text>
+  </g>
+  <g>
+    <rect x="650" y="228" width="120" height="86" rx="8" class="node"/>
+    <text x="710" y="252" text-anchor="middle" class="sub">（6）防雨罩</text>
+    <text x="710" y="274" text-anchor="middle" class="sub">接线柱设</text>
+    <text x="710" y="296" text-anchor="middle" class="sub">防护罩</text>
+  </g>
+  <text x="400" y="344" text-anchor="middle" class="sub">人持证 · 机合格 · 线合规 · 环境可控 · 收工断电 —— 任一项打不了勾就不开机</text>
+</svg>
