@@ -1,5 +1,7 @@
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
+import { readFileSync, existsSync } from 'node:fs'
+import { resolve } from 'node:path'
 
 const SITE = 'https://xn--nqv61tpnd.cn'
 const NAME = '电焊机.cn'
@@ -19,6 +21,116 @@ function canonicalTags(pageData) {
   const rel = (pageData && pageData.relativePath) || 'index.md'
   let p = rel.replace(/index\.md$/, '').replace(/\.md$/, '')
   return [['link', { rel: 'canonical', href: SITE + '/' + p }]]
+}
+
+/**
+ * 文章页自动注入 Article + FAQPage + Breadcrumb 结构化数据。
+ * 仅对 docs/articles/*.md 生效；FAQ 从正文「## 常见问题」小节提取。
+ * 注入时机：transformHead 在页面构建时调用，幂等可重复构建。
+ * 与 config 的全局 Organization 脚本并存，不冲突。
+ */
+function articleSchemaTags(pageData) {
+  const rel = (pageData && pageData.relativePath) || ''
+  const m = /^articles\/([^.]+)\.md$/.exec(rel)
+  if (!m) return []
+  const slug = m[1]
+  const url = SITE + '/articles/' + slug
+  const fm = pageData.frontmatter || {}
+  const title = fm.title || pageData.title || ''
+  const desc = fm.desc || ''
+  const date = fm.date || ''
+
+  // 从正文提取 FAQ：含「常见问题」的 H2 小节内、每个「### 问句」为一个问答。
+  // pageData 不含正文，直接读源文件；构建时 cwd 为 docs/。
+  let rawContent = ''
+  const candidates = [rel, resolve('docs', rel), resolve(process.cwd(), rel)]
+  for (const c of candidates) {
+    try { if (existsSync(c)) { rawContent = readFileSync(c, 'utf-8').replace(/^\uFEFF/, ''); break } } catch { /* ignore */ }
+  }
+  const faqs = []
+  if (rawContent) {
+    let inFaq = false
+    let curQ = ''
+    const curA = []
+    const flush = () => {
+      if (curQ && curA.length) {
+        faqs.push({
+          q: curQ,
+          a: curA.join(' ').replace(/[*_`>]/g, '').replace(/\s+/g, ' ').trim(),
+        })
+        curQ = ''
+        curA.length = 0
+      }
+    }
+    for (const line of rawContent.split('\n')) {
+      if (/^##\s+/.test(line)) {
+        if (inFaq) { flush(); break }
+        inFaq = /常见问题/.test(line)
+        continue
+      }
+      if (!inFaq) continue
+      const qm = /^###\s+(.+?[？?])\s*$/.exec(line)
+      if (qm) {
+        flush()
+        curQ = qm[1].replace(/^Q\d+\s*[：:]\s*/, '').trim()
+        curA.length = 0
+      } else if (curQ && line.trim() && !/^[#>\-]{1,3}\s*$/.test(line)) {
+        curA.push(line.trim())
+      }
+    }
+    flush()
+  }
+
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    headline: title,
+    description: desc,
+    datePublished: date,
+    dateModified: date,
+    inLanguage: 'zh-CN',
+    author: { '@type': 'Organization', name: NAME },
+    publisher: {
+      '@type': 'Organization',
+      name: NAME,
+      url: SITE,
+      logo: { '@type': 'ImageObject', url: SITE + '/favicon.svg' },
+    },
+    isAccessibleForFree: true,
+  }
+  const graph = [
+    articleSchema,
+    {
+      '@type': 'WebPage',
+      '@id': url + '#webpage',
+      url,
+      name: title,
+      description: desc,
+      inLanguage: 'zh-CN',
+      breadcrumb: {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: '首页', item: SITE + '/' },
+          { '@type': 'ListItem', position: 2, name: '文章资讯', item: SITE + '/articles/' },
+          { '@type': 'ListItem', position: 3, name: title, item: url },
+        ],
+      },
+    },
+  ]
+  if (faqs.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': url + '#faq',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    })
+  }
+  const finalSchema = faqs.length ? { '@context': 'https://schema.org', '@graph': graph } : articleSchema
+  return [['script', { type: 'application/ld+json' }, JSON.stringify(finalSchema)]]
 }
 
 /**
@@ -53,7 +165,7 @@ export default withMermaid(
       plugins: [basePlaceholderPlugin(BASE)],
     },
     sitemap: { hostname: SITE },
-    transformHead: ({ pageData }) => canonicalTags(pageData),
+    transformHead: ({ pageData }) => [...canonicalTags(pageData), ...articleSchemaTags(pageData)],
     head: [
       ['meta', { name: 'viewport', content: 'width=device-width,initial-scale=1' }],
       ['meta', { name: 'keywords', content: '电焊机,逆变焊机,二保焊机,氩弧焊机,等离子切割机,焊接设备,电焊机厂家' }],

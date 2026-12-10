@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="t">
+  <title id="t">电焊机故障排查四级定位流程</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+    .warn { fill: #d93025; font: 10px system-ui; }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="320" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">电焊机故障排查 · 四级定位</text>
+  <g>
+    <rect x="40" y="60" width="150" height="80" rx="8" class="node-hl"/>
+    <text x="115" y="88" text-anchor="middle" class="lbl">① 输入侧</text>
+    <text x="115" y="108" text-anchor="middle" class="sub">插座电压 · 插头线 · 空开 · 急停</text>
+    <text x="115" y="124" text-anchor="middle" class="sub">三相查缺相 · 三相平衡</text>
+  </g>
+  <g>
+    <rect x="220" y="60" width="150" height="80" rx="8" class="node"/>
+    <text x="295" y="88" text-anchor="middle" class="lbl">② 保护与散热</text>
+    <text x="295" y="108" text-anchor="middle" class="sub">指示灯 · 故障代码 · 风扇</text>
+    <text x="295" y="124" text-anchor="middle" class="sub">滤网积尘 · 环境温度 · 靠墙距离</text>
+  </g>
+  <g>
+    <rect x="400" y="60" width="150" height="80" rx="8" class="node"/>
+    <text x="475" y="88" text-anchor="middle" class="lbl">③ 输出回路</text>
+    <text x="475" y="108" text-anchor="middle" class="sub">焊把线 · 地线夹 · 快速接头</text>
+    <text x="475" y="124" text-anchor="middle" class="sub">内断外不断用压降法</text>
+  </g>
+  <g>
+    <rect x="580" y="60" width="150" height="80" rx="8" class="node"/>
+    <text x="655" y="88" text-anchor="middle" class="lbl">④ 内部电路</text>
+    <text x="655" y="108" text-anchor="middle" class="sub">保险 · 开关 · 辅助电源</text>
+    <text x="655" y="124" text-anchor="middle" class="sub">控制板 · 驱动板 · IGBT</text>
+  </g>
+  <path d="M190 100 L220 100" class="arrow"/>
+  <path d="M370 100 L400 100" class="arrow"/>
+  <path d="M550 100 L580 100" class="arrow"/>
+  <g>
+    <rect x="120" y="190" width="300" height="90" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="135" y="212" style="font:700 12px system-ui;fill:#e67e22">⚠ 安全边界 · 满足即停手</text>
+    <text x="135" y="232" class="sub">电容 470–1000μF / 400–600V · 断电等 5 分钟</text>
+    <text x="135" y="248" class="sub">焦糊味 / 烟迹 · 输出电压超铭牌 20% · 浸水未干燥</text>
+    <text x="135" y="264" class="sub">故障代码无定义 → 找专业人员 · 不擅自拆机</text>
+  </g>
+  <g>
+    <rect x="440" y="190" width="300" height="90" rx="10" fill="#f6f8fa" stroke="#34495e" stroke-width="1.5"/>
+    <text x="455" y="212" style="font:700 12px system-ui;fill:#34495e">📋 现场六项合规</text>
+    <text x="455" y="232" class="sub">JGJ59-2011 3.19.3-5 · 安装验收签字</text>
+    <text x="455" y="248" class="sub">漏电保护 · 二次空载降压 · 一次线 ≤5m 穿管</text>
+    <text x="455" y="264" class="sub">二次线防水橡皮护套铜软电缆 · 防雨罩与接线柱防护</text>
+  </g>
+</svg>

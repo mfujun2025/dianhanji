@@ -70,7 +70,7 @@
 <a class="dhj-card" href="@BASE@/articles/welder-troubleshooting">
   <p class="t">电焊机故障排查手册：不通电、跳闸、不出弧怎么一步步查</p>
   <p class="d">电焊机不通电、合闸跳闸、有电不出弧、焊一会儿就停，分别该怎么查？本文按输入侧、保护机制、输出回路到内部电路的顺序，给出排查步骤、判断数值与安全边界，附施工现场六条硬要求。</p>
-  <p class="m">2026-12-03 · 使用与维护 · 约 4292 字 →</p>
+  <p class="m">2026-12-03 · 使用与维护 · 约 4333 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/maintenance-guide">
