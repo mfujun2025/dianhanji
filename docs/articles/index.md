@@ -11,7 +11,7 @@
 | 主题分类 | 内容范围 | 当前篇数 |
 |---------|---------|---------|
 | [选型与参数](#选型与参数) | 机型对比、参数解读、按工况选型 | 5 |
-| [焊接工艺](#焊接工艺) | 工艺要点、常见缺陷与对策 | 1 |
+| [焊接工艺](#焊接工艺) | 工艺要点、常见缺陷与对策 | 2 |
 | [使用与维护](#使用与维护) | 日常保养、故障排查、安全规范 | 4 |
 | [行业动态](#行业动态) | 技术趋势、能耗与自动化 | 1 |
 
@@ -24,7 +24,7 @@
 <a class="dhj-card" href="@BASE@/articles/welding-consumables-guide">
   <p class="t">焊条型号怎么选？J422、J506、ER50-6 与母材匹配对照</p>
   <p class="d">焊条型号怎么选才不出错？本文讲清 GB/T 5117 型号与 J422、J507、A102 牌号的读法，酸性与碱性焊条怎么分、怎么烘，ER50-6 与 ER308L 焊丝怎么配保护气，附母材匹配表与常见问答。</p>
-  <p class="m">2026-12-10 · 选型与参数 · 约 6723 字 →</p>
+  <p class="m">2026-12-10 · 选型与参数 · 约 6775 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-purchase-guide">
@@ -42,7 +42,7 @@
 <a class="dhj-card" href="@BASE@/articles/how-to-choose-welder">
   <p class="t">电焊机怎么选？按板厚、材质、供电三步定机型</p>
   <p class="d">从母材与板厚到工艺与机型的完整决策路径，含四类工艺对比表与供电核对清单。</p>
-  <p class="m">2026-09-28 · 选型与参数 · 约 1267 字 →</p>
+  <p class="m">2026-09-28 · 选型与参数 · 约 1343 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-parameters">
@@ -59,10 +59,16 @@
 
 <div class="dhj-cards">
 
+<a class="dhj-card" href="@BASE@/articles/welding-distortion-control">
+  <p class="t">焊接变形怎么控制：从变形类型到焊后矫正的完整路径</p>
+  <p class="d">焊接变形有哪六种表现、由什么决定、设计装配施焊各阶段怎么控？本文以 GB 50661-2011 第7.11、7.13 节为骨架，结合协会与科普资料，给出预留余量、反变形、焊接顺序、火焰矫正的可执行做法与温度边界。</p>
+  <p class="m">2026-12-12 · 焊接工艺 · 约 6606 字 →</p>
+</a>
+
 <a class="dhj-card" href="@BASE@/articles/weld-defects">
   <p class="t">常见焊接缺陷有哪些？气孔、飞溅、咬边的成因与对策</p>
   <p class="d">把车间最常见的 6 类焊接缺陷逐条拆开：现象、原因、当场怎么调、怎么预防。</p>
-  <p class="m">2026-09-28 · 焊接工艺 · 约 1385 字 →</p>
+  <p class="m">2026-09-28 · 焊接工艺 · 约 1462 字 →</p>
 </a>
 
 </div>
@@ -82,7 +88,7 @@
 <a class="dhj-card" href="@BASE@/articles/welding-current-guide">
   <p class="t">电焊机电流怎么调？焊条直径、板厚与焊接位置的对照方法</p>
   <p class="d">电焊机电流调到多大合适？本文从焊条直径基准公式讲起，分板厚、焊接位置、药皮类型给出电流对照区间，附试焊微调三步法、常见误区和一问一答，帮你把电流旋钮从凭感觉调到有依据。</p>
-  <p class="m">2026-12-10 · 使用与维护 · 约 7135 字 →</p>
+  <p class="m">2026-12-10 · 使用与维护 · 约 7184 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-troubleshooting">

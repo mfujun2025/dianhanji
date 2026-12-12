@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" role="img" aria-labelledby="t">
+  <title id="t">焊接变形控制六步流程：识别类型、拆开变量、设计预留、装配反变形、焊接顺序、焊后矫正</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="370" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊接变形控制 · 六步路径（能焊前控住，不留到焊后烤）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 识别变形类型</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">纵向/横向收缩 · 弯曲 · 角变形</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">波浪 · 扭曲 · 记方向与量值</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 拆开两个变量</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">热输入：电流 · 电压 · 速度</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">拘束：夹具 · 定位焊 · 材料</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 设计阶段预留</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">焊缝对称于截面中性轴</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">减小焊缝尺寸与数量</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 装配反变形</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">预留收缩裕量 · 反向预置</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">刚性固定慎用 · 分部组装</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 控制焊接顺序</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">双面对称 · 分段退焊 · 跳焊</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">先焊收缩大的接头</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 焊后矫正</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">机械方法优先 · 局部加热</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">冷却后复测 · 记入履历</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <g>
+    <rect x="40" y="296" width="340" height="62" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="55" y="316" style="font:700 12px system-ui;fill:#e67e22">⚠ 矫正温度红线 · GB 50661-2011 7.13</text>
+    <text x="55" y="334" class="sub">矫正 ≤800℃ 或钢厂推荐温度两者较低值</text>
+    <text x="55" y="350" class="sub">调质钢 ≤最高回火温度 · 低合金钢 &gt;650℃ 严禁急冷</text>
+  </g>
+  <g>
+    <rect x="420" y="296" width="340" height="62" rx="10" fill="#f6f8fa" stroke="#34495e" stroke-width="1.5"/>
+    <text x="435" y="316" style="font:700 12px system-ui;fill:#34495e">📋 顺序要点 · GB 50661-2011 7.11</text>
+    <text x="435" y="334" class="sub">长焊缝宜分段退焊或多人对称焊 · 宜跳焊</text>
+    <text x="435" y="350" class="sub">先焊收缩量大的接头 · 接头在小拘束状态下焊</text>
+  </g>
+</svg>
