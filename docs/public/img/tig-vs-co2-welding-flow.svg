@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" role="img" aria-labelledby="t">
+  <title id="t">氩弧焊与二保焊六步决策流程：定材质板厚、定质量要求、定批量与环境、选141或135/131、配气配丝、试焊与验收</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="370" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">氩弧焊 vs 二保焊 · 六步选型（一次只动一个变量）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 定材质与板厚</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">不锈钢/铝/钛 · 碳钢</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">薄板 · 中厚板分开看</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 定质量与位置</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">根部成型 · 外观 · 探伤</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">平横焊 · 全位置</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 定批量与环境</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">长焊缝批量 · 单件返修</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">风速 · 湿度 · 通风</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 选工艺代号</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">141 钨极氩弧焊</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">135 二保焊 / 131 MIG</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 配气与焊材</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">氩 ≥99.99% / 二氧化碳 ≥99.5%</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">焊丝按母材与工艺评定</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 试焊与验收</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">热输入 · 背面保护</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">外观 · 无损检测</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <g>
+    <rect x="40" y="296" width="340" height="62" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="55" y="316" style="font:700 12px system-ui;fill:#e67e22">⚠ 环境红线 · GB 50661-2011 第7.5节</text>
+    <text x="55" y="334" class="sub">气保焊风速不宜超过 2m/s，焊条电弧焊 8m/s</text>
+    <text x="55" y="350" class="sub">湿度大于 90%、雨雪、低于 -10℃ 按规定处置</text>
+  </g>
+  <g>
+    <rect x="420" y="296" width="340" height="62" rx="10" fill="#f6f8fa" stroke="#34495e" stroke-width="1.5"/>
+    <text x="435" y="316" style="font:700 12px system-ui;fill:#34495e">📋 标准口径 · 版本核对</text>
+    <text x="435" y="334" class="sub">GB/T 5185 代号 · GB/T 39255 保护气</text>
+    <text x="435" y="350" class="sub">GB/T 8110 / 39280 焊丝 · 热输入按 WPS 体系</text>
+  </g>
+</svg>
