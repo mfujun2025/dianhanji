@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" role="img" aria-labelledby="t">
+  <title id="t">焊缝无损检测六步流程：定等级与比例、外观检查合格、等24h或48h、内部UT/RT与表面MT/PT、按现行标准评定、返修后原方法复探</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="370" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊缝无损检测 · 六步路径（先定规则，再选方法，最后等时机到位）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 定等级与比例</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">设计文件定质量等级</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">一级100% · 二级≥20%</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 外观检查合格</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">8.2.1 / 8.2.2 外观与尺寸</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">发现裂纹先扩大表面检测</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 等检测时机</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">静载：Ⅲ/Ⅳ类或C/D级 24h</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">疲劳：Ⅰ/Ⅱ类或A/B级 24h</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 选方法</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">内部：UT 裂纹 / RT 体积型</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">表面：MT 铁磁 / PT 开口</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 按现行标准评定</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">检测等级 · 验收等级</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">人员资格 · 委托与报告</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 判定与复探</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">清除缺欠后重新起算</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">原方法与质量标准复检</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <g>
+    <rect x="40" y="296" width="340" height="62" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="55" y="316" style="font:700 12px system-ui;fill:#e67e22">⚠ 等待时间 · GB 50661-2011 8.2.3 / 8.3.3</text>
+    <text x="55" y="334" class="sub">静载：Ⅲ/Ⅳ类或C/D级24h；≥690MPa或调质48h</text>
+    <text x="55" y="350" class="sub">疲劳：Ⅰ/Ⅱ类或A/B级24h；Ⅲ/Ⅳ类或C/D级48h</text>
+  </g>
+  <g>
+    <rect x="420" y="296" width="340" height="62" rx="10" fill="#f6f8fa" stroke="#34495e" stroke-width="1.5"/>
+    <text x="435" y="316" style="font:700 12px system-ui;fill:#34495e">📋 版本核对 · 现行标准</text>
+    <text x="435" y="334" class="sub">GB/T 11345-2023 · GB/T 29712-2023 · GB/T 3323.1-2019</text>
+    <text x="435" y="350" class="sub">MT/PT 2025 版自2026-02-01起实施 · 射线作业守 GBZ 117-2022</text>
+  </g>
+</svg>
