@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" role="img" aria-labelledby="t">
+  <title id="t">焊前预热与焊后热处理六步工艺链：定材质板厚、查表7.6.2最低预热温度、按碳当量与氢量拘束修正、加热测温控道间、焊后消氢250至350摄氏度、必要时按JB/T6046消应力</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="370" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊前预热 · 六步工艺链（先定温度，再控过程，最后补做焊后热处理）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 定材质与板厚</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">按牌号归入表7.6.2行</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">板厚不同按较厚者取</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 查最低预热温度</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">Q235~Q460 分五档板厚</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">“/”表示0℃以上可不预热</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 逐条修正</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">非低氢焊材 / 低于0℃ +20℃</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">热输入每+5kJ/cm −20℃</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 加热与测温</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">坡口两侧&gt;1.5倍板厚且≥100mm</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">背面测温·离焊点≥75mm</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 焊后消氢</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">250~350℃（GB 50661 7.7）</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">每25mm≥0.5h且总≥1h后缓冷</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 必要时消应力</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">按 JB/T 6046 退火</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">碳钢约600~680℃·每侧≥3倍板厚</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <g>
+    <rect x="40" y="296" width="340" height="62" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="55" y="316" style="font:700 12px system-ui;fill:#e67e22">⚠ 冷裂纹三要素 · 预热对三项都起作用</text>
+    <text x="55" y="334" class="sub">淬硬组织：降冷速避开马氏体区</text>
+    <text x="55" y="350" class="sub">氢：延长扩散 · 拘束应力：减小温度梯度</text>
+  </g>
+  <g>
+    <rect x="420" y="296" width="340" height="62" rx="10" fill="#f6f8fa" stroke="#34495e" stroke-width="1.5"/>
+    <text x="435" y="316" style="font:700 12px system-ui;fill:#34495e">📋 口径并列 · 以项目工艺评定为准</text>
+    <text x="435" y="334" class="sub">道间上限：静载250℃ / 疲劳与调质230℃</text>
+    <text x="435" y="350" class="sub">返修预热+30%~50% · 消氢温度另有工程口径</text>
+  </g>
+</svg>
