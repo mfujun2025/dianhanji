@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="t">
+  <title id="t">焊接工艺评定七步流程：列清单选标准、编制预焊接工艺规程 pWPS、试件施焊并记录、外观与无损检测、破坏性试验、形成焊接工艺评定报告 PQR、编制焊接工艺规程 WPS 并备案</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊接工艺评定 · 七步流程（GB 50661-2011 第6章）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="82" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 列清单、选标准</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">接头 / 母材 / 厚度 / 位置</text>
+    <text x="140" y="115" text-anchor="middle" class="sub">钢结构与承压设备分流</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="82" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 编制 pWPS</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">焊材 / 电流电压 / 速度</text>
+    <text x="400" y="115" text-anchor="middle" class="sub">预热、道间、保护气、热处理</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="82" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 试件施焊与记录</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">本单位持证焊工施焊</text>
+    <text x="660" y="115" text-anchor="middle" class="sub">厚度按表6.2.4 · 过程见证</text>
+  </g>
+  <path d="M240 91 L300 91" class="arrow"/>
+  <path d="M500 91 L560 91" class="arrow"/>
+
+  <g>
+    <rect x="560" y="190" width="200" height="82" rx="8" class="node"/>
+    <text x="660" y="218" text-anchor="middle" class="lbl">④ 外观与无损检测</text>
+    <text x="660" y="238" text-anchor="middle" class="sub">5倍放大镜 · 咬边≤0.5mm</text>
+    <text x="660" y="255" text-anchor="middle" class="sub">RT/UT 不低于 BⅡ级</text>
+  </g>
+  <g>
+    <rect x="300" y="190" width="200" height="82" rx="8" class="node"/>
+    <text x="400" y="218" text-anchor="middle" class="lbl">⑤ 破坏性试验</text>
+    <text x="400" y="238" text-anchor="middle" class="sub">拉伸 / 弯曲180° / 冲击</text>
+    <text x="400" y="255" text-anchor="middle" class="sub">硬度 HV10 · 宏观酸蚀</text>
+  </g>
+  <g>
+    <rect x="40" y="190" width="200" height="82" rx="8" class="node"/>
+    <text x="140" y="218" text-anchor="middle" class="lbl">⑥ 形成 PQR</text>
+    <text x="140" y="238" text-anchor="middle" class="sub">实测参数 + 检验结果</text>
+    <text x="140" y="255" text-anchor="middle" class="sub">有资质检查单位评定</text>
+  </g>
+  <path d="M660 132 L660 190" class="arrow"/>
+  <path d="M560 231 L500 231" class="arrow"/>
+  <path d="M300 231 L240 231" class="arrow"/>
+
+  <g>
+    <rect x="40" y="330" width="200" height="82" rx="8" class="node-hl"/>
+    <text x="140" y="358" text-anchor="middle" class="lbl">⑦ 编 WPS 并备案</text>
+    <text x="140" y="378" text-anchor="middle" class="sub">依据 PQR 定参数范围</text>
+    <text x="140" y="395" text-anchor="middle" class="sub">全套文件报相关单位</text>
+  </g>
+  <path d="M140 272 L140 330" class="arrow"/>
+
+  <g>
+    <rect x="300" y="330" width="460" height="82" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="316" y="351" style="font:700 12px system-ui;fill:#e67e22">⚠ 覆盖与重评 · 别凭印象套报告</text>
+    <text x="316" y="371" class="sub">表6.2.4：t≤25mm 覆盖 3mm~2t；25&lt;t≤70mm 覆盖 0.75t~2t；t&gt;70mm 覆盖 0.75t~不限</text>
+    <text x="316" y="391" class="sub">6.3：气保焊电流/电压/速度超过 10%/7%/10% 即重评 · 6.6 免评须书面签发</text>
+  </g>
+</svg>

@@ -11,7 +11,7 @@
 | 主题分类 | 内容范围 | 当前篇数 |
 |---------|---------|---------|
 | [选型与参数](#选型与参数) | 机型对比、参数解读、按工况选型 | 5 |
-| [焊接工艺](#焊接工艺) | 工艺要点、常见缺陷与对策 | 5 |
+| [焊接工艺](#焊接工艺) | 工艺要点、常见缺陷与对策 | 6 |
 | [使用与维护](#使用与维护) | 日常保养、故障排查、安全规范 | 4 |
 | [行业动态](#行业动态) | 技术趋势、能耗与自动化 | 1 |
 
@@ -24,7 +24,7 @@
 <a class="dhj-card" href="@BASE@/articles/welding-consumables-guide">
   <p class="t">焊条型号怎么选？J422、J506、ER50-6 与母材匹配对照</p>
   <p class="d">焊条型号怎么选才不出错？本文讲清 GB/T 5117 型号与 J422、J507、A102 牌号的读法，酸性与碱性焊条怎么分、怎么烘，ER50-6 与 ER308L 焊丝怎么配保护气，附母材匹配表与常见问答。</p>
-  <p class="m">2026-12-10 · 选型与参数 · 约 6944 字 →</p>
+  <p class="m">2026-12-10 · 选型与参数 · 约 6976 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-purchase-guide">
@@ -59,10 +59,16 @@
 
 <div class="dhj-cards">
 
+<a class="dhj-card" href="@BASE@/articles/welding-procedure-qualification">
+  <p class="t">焊接工艺评定怎么做：从 pWPS 到 WPS 的流程、覆盖范围与免评条件</p>
+  <p class="d">焊接工艺评定不是填一张表。本文按 GB 50661-2011 第6章逐条捋清强条6.1.1、七步流程、表6.2.4厚度覆盖、6.3重评阈值、6.5合格线与6.6免评条件，并并列说明 NB/T 47014-2023 承压设备体系，数值均对应原始条款。</p>
+  <p class="m">2026-12-15 · 焊接工艺 · 约 7202 字 →</p>
+</a>
+
 <a class="dhj-card" href="@BASE@/articles/weld-preheat-pwht">
   <p class="t">焊前预热温度怎么定：从冷裂纹到消氢、消应力的完整工艺链</p>
   <p class="d">焊前预热不是把工件烤热那么简单。本文按 GB 50661-2011 第7.6~7.8、7.12条，把最低焊前预热温度表、四条修正、加热范围与测温点、道间温度上限、焊后消氢和消除应力一次讲清，数值逐条对应条款。</p>
-  <p class="m">2026-12-14 · 焊接工艺 · 约 6832 字 →</p>
+  <p class="m">2026-12-14 · 焊接工艺 · 约 6869 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/tig-vs-co2-welding">
@@ -74,7 +80,7 @@
 <a class="dhj-card" href="@BASE@/articles/weld-ndt-guide">
   <p class="t">焊缝无损检测怎么做：UT、RT、MT、PT 方法选择、比例与时机</p>
   <p class="d">焊缝无损检测查什么、四种常规方法怎么选、一级二级焊缝检测比例多少、焊后24h还是48h才能探伤？本文按 GB 50661-2011 第8.2、8.3节条文，结合现行 GB/T 11345-2023、GB/T 29712-2023 等标准，给出可执行的检测路径。</p>
-  <p class="m">2026-12-13 · 焊接工艺 · 约 7390 字 →</p>
+  <p class="m">2026-12-13 · 焊接工艺 · 约 7431 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welding-distortion-control">
@@ -106,7 +112,7 @@
 <a class="dhj-card" href="@BASE@/articles/welding-current-guide">
   <p class="t">电焊机电流怎么调？焊条直径、板厚与焊接位置的对照方法</p>
   <p class="d">电焊机电流调到多大合适？本文从焊条直径基准公式讲起，分板厚、焊接位置、药皮类型给出电流对照区间，附试焊微调三步法、常见误区和一问一答，帮你把电流旋钮从凭感觉调到有依据。</p>
-  <p class="m">2026-12-10 · 使用与维护 · 约 7264 字 →</p>
+  <p class="m">2026-12-10 · 使用与维护 · 约 7294 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-troubleshooting">
