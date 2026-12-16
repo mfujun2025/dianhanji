@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" aria-labelledby="t">
+  <title id="t">电焊烟尘防护六步流程：识别焊材与工艺、对照4 mg/m³接触限值、布置局部排风、密闭空间加测氧与气体、选配KN95或KN100呼吸器、纳入GBZ 188-2025职业健康监护</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="380" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">电焊烟尘 · 六步防护路径（先工程控制，再个体防护，最后监护归档）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 识别焊材与工艺</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">碳钢 / 不锈钢 / 镀锌件</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">Fe、Mn、Cr、Ni、Zn 成分不同</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 对照接触限值</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">GBZ 2.1-2019 表2 总尘 4 mg/m³</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">呼尘口径冲突并列注明</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 布置局部排风</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">罩口避开呼吸带 · 靠近弧区</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">吸风距离 ≤200 mm 时 0.5~1.0 m/s</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 密闭空间加测</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">氧含量 19.5%~23.5%</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">强制送排风 · 外部监护</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 选配呼吸器</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">接触焊接烟至少 KN95</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">浓度未知或缺氧用供气式</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 监护与归档</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">GBZ 188-2025 四类检查</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">上岗前 / 在岗 / 离岗 / 应急</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <g>
+    <rect x="40" y="294" width="340" height="68" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="55" y="314" style="font:700 12px system-ui;fill:#e67e22">⚠ 通风数值 · GB 51401-2019 第9.2节</text>
+    <text x="55" y="332" class="sub">含尘气流不通过呼吸区 · 罩口 0.5~1.0 m/s（距离 ≤200 mm）</text>
+    <text x="55" y="350" class="sub">其他口径 1~2 m/s / 0.5~1.5 m/s 并列，以项目通风方案为准</text>
+  </g>
+  <g>
+    <rect x="420" y="294" width="340" height="68" rx="10" fill="#f6f8fa" stroke="#34495e" stroke-width="1.5"/>
+    <text x="435" y="314" style="font:700 12px system-ui;fill:#34495e">📋 版本与口径核对 · 现行标准</text>
+    <text x="435" y="332" class="sub">GBZ 2.1-2019 · GB/T 18664-2002 · GB 2626-2019</text>
+    <text x="435" y="350" class="sub">GBZ 188-2025 自 2026-08-01 施行，代替 2014 版</text>
+  </g>
+</svg>

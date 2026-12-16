@@ -12,7 +12,7 @@
 |---------|---------|---------|
 | [选型与参数](#选型与参数) | 机型对比、参数解读、按工况选型 | 5 |
 | [焊接工艺](#焊接工艺) | 工艺要点、常见缺陷与对策 | 6 |
-| [使用与维护](#使用与维护) | 日常保养、故障排查、安全规范 | 4 |
+| [使用与维护](#使用与维护) | 日常保养、故障排查、安全规范 | 5 |
 | [行业动态](#行业动态) | 技术趋势、能耗与自动化 | 1 |
 
 ---
@@ -24,7 +24,7 @@
 <a class="dhj-card" href="@BASE@/articles/welding-consumables-guide">
   <p class="t">焊条型号怎么选？J422、J506、ER50-6 与母材匹配对照</p>
   <p class="d">焊条型号怎么选才不出错？本文讲清 GB/T 5117 型号与 J422、J507、A102 牌号的读法，酸性与碱性焊条怎么分、怎么烘，ER50-6 与 ER308L 焊丝怎么配保护气，附母材匹配表与常见问答。</p>
-  <p class="m">2026-12-10 · 选型与参数 · 约 6976 字 →</p>
+  <p class="m">2026-12-10 · 选型与参数 · 约 7059 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-purchase-guide">
@@ -74,7 +74,7 @@
 <a class="dhj-card" href="@BASE@/articles/tig-vs-co2-welding">
   <p class="t">氩弧焊和二保焊的区别：按材质、板厚、质量与成本四步选对工艺</p>
   <p class="d">氩弧焊和二保焊的区别不只是气体不同：电极、填丝、热输入、背面保护、防风要求与综合成本都会跟着变。本文按 GB/T 5185 代号、GB 50661-2011 条文及现行焊材气体标准，把两种工艺的适用边界逐项拆开。</p>
-  <p class="m">2026-12-13 · 焊接工艺 · 约 7368 字 →</p>
+  <p class="m">2026-12-13 · 焊接工艺 · 约 7404 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/weld-ndt-guide">
@@ -103,16 +103,22 @@
 
 <div class="dhj-cards">
 
+<a class="dhj-card" href="@BASE@/articles/welding-fume-protection">
+  <p class="t">电焊烟尘怎么防护：限值、通风、呼吸器与体检逐条讲清</p>
+  <p class="d">电焊烟尘的 PC-TWA 总尘限值是 4 mg/m³（GBZ 2.1-2019 表2）。本文按通风、呼吸器、密闭空间、职业健康监护的顺序，逐条给出罩口风速、KN95/KN100 选型条件、GBZ 188-2025 换版变化，冲突口径并列注明，不写厂商宣称。</p>
+  <p class="m">2026-12-16 · 使用与维护 · 约 6643 字 →</p>
+</a>
+
 <a class="dhj-card" href="@BASE@/articles/welder-safety-operation">
   <p class="t">电焊机安全操作规程：从持证上岗到收工断电的完整清单</p>
   <p class="d">电焊机安全操作规程到底包含哪些要求？本文按上岗前、接线、焊接中、收工四个阶段梳理，逐条讲清接地接零、漏电保护、一次线二次线长度、二次空载降压等硬要求，附 JGJ59-2011 依据与常见问答。</p>
-  <p class="m">2026-12-10 · 使用与维护 · 约 6909 字 →</p>
+  <p class="m">2026-12-10 · 使用与维护 · 约 6975 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welding-current-guide">
   <p class="t">电焊机电流怎么调？焊条直径、板厚与焊接位置的对照方法</p>
   <p class="d">电焊机电流调到多大合适？本文从焊条直径基准公式讲起，分板厚、焊接位置、药皮类型给出电流对照区间，附试焊微调三步法、常见误区和一问一答，帮你把电流旋钮从凭感觉调到有依据。</p>
-  <p class="m">2026-12-10 · 使用与维护 · 约 7294 字 →</p>
+  <p class="m">2026-12-10 · 使用与维护 · 约 7343 字 →</p>
 </a>
 
 <a class="dhj-card" href="@BASE@/articles/welder-troubleshooting">
