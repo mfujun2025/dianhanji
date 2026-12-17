@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" aria-labelledby="t">
+  <title id="t">焊条烘干六步流程：识别药皮类型、按类设定温度、到温计时与缓冷、转入保温箱与保温筒、控制露天放置时限、按次数上限重新烘干</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="380" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊条烘干 · 六步流程（先分类型定温，再计时、保温、控时、限次）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 识别药皮类型</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">酸性 / 低氢型 / 不锈钢</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">按牌号分批，不混一箱</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 按类设定烘干温度</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">酸性 100~150℃，低氢 300~430℃</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">不锈钢 250℃±10℃（制度口径）</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 到温计时与缓冷</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">入炉≤最高温度一半，徐徐升温</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">到温后计 1~2h，整批进出</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 保温箱 / 保温筒</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">烘后入≥120℃保温箱待用</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">筒保温 70~150℃，用时不低于 120℃</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 控制露天放置时间</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">大气放置≤4h</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">Ⅲ/Ⅳ类钢材、承压焊材≤2h</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 按次数上限重新烘干</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">超限口径 1次 / 2次 / 3次并列</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">以项目方案与 PQR/WPS 为准</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <g>
+    <rect x="40" y="294" width="340" height="68" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="55" y="314" style="font:700 12px system-ui;fill:#e67e22">⚠ 温度口径 · GB 50661-2011 第7.2节</text>
+    <text x="55" y="332" class="sub">酸性 100~150℃ · 低氢 300~430℃ · 瓷环 120~150℃（1~2h）</text>
+    <text x="55" y="350" class="sub">不锈钢 250℃±10℃ 属制度口径；焊剂按厂家推荐温度</text>
+  </g>
+  <g>
+    <rect x="420" y="294" width="340" height="68" rx="10" fill="#f6f8fa" stroke="#34495e" stroke-width="1.5"/>
+    <text x="435" y="314" style="font:700 12px system-ui;fill:#34495e">📋 冲突并列 · 不取统一值</text>
+    <text x="435" y="332" class="sub">重新烘干：GB 50661 ≤1次，云南建投/耐候钢规程 ≤2次</text>
+    <text x="435" y="350" class="sub">安全管理网 ≤3次；仓储≤60%RH、离地离墙≥300mm</text>
+  </g>
+</svg>
