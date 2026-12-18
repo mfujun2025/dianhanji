@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 388" width="800" height="388" role="img" aria-labelledby="t">
+  <title id="t">焊接气瓶安全七步流程：认瓶色与检验期、量5米10米间距、乙炔瓶立放固定、装减压器与回火防止器、按气体选软管颜色、留余压控温度、用后归库记录</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="388" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊接气瓶安全 · 七步流程（先认瓶与量距，再装气路、控余压、归库留痕）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 认瓶色与检验期</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">氧淡蓝 / 乙炔白 / 氩银灰</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">看钢印，过期或送检未合格停用</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 量 5 米与 10 米</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">氧瓶—乙炔瓶 ≥5m</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">两瓶—动火点 ≥10m（GB 30871）</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 乙炔瓶立放固定</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">严禁卧放，防倾倒与防晒</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">瓶体温度不超 40℃</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 装减压器与回火器</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">螺纹拧足 5 扣以上，各自单向阀</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">乙炔瓶装防回火装置</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 软管按气体配色</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">氧蓝 / 乙炔红 / 氩黑 / LPG橙</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">专管专用，肥皂水查漏不用明火</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 留余压与控温</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">用尽不排空，余压口径并列</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">冻结禁火烤，热水解冻</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <g>
+    <rect x="40" y="294" width="340" height="76" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="55" y="314" style="font:700 12px system-ui;fill:#e67e22">⚠ 换版 · 2026 年已实施</text>
+    <text x="55" y="332" class="sub">GB 9448-2025 焊接与切割安全（2026-08-01 实施）</text>
+    <text x="55" y="350" class="sub">GB/T 2550-2025 橡胶软管（2026-03-01 实施）</text>
+    <text x="55" y="365" class="sub">GB 30871-2022 第5.2.13条为现行强条原文</text>
+  </g>
+  <g>
+    <rect x="420" y="294" width="340" height="76" rx="10" fill="#f6f8fa" stroke="#34495e" stroke-width="1.5"/>
+    <text x="435" y="314" style="font:700 12px system-ui;fill:#34495e">📋 冲突并列 · 不取统一值</text>
+    <text x="435" y="332" class="sub">余压：SL398 氧0.1~0.2MPa/乙炔0.05MPa</text>
+    <text x="435" y="350" class="sub">厦门：压缩≥0.05MPa、液化留0.5%~1.0%</text>
+    <text x="435" y="365" class="sub">以项目方案、充装单位与现行规程为准</text>
+  </g>
+</svg>
