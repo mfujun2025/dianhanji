@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 404" width="800" height="404" role="img" aria-labelledby="t">
+  <title id="t">焊接面罩遮光号七步选择流程：认工艺电流、查最低与推荐遮光号、核对标准编号与 W 标识、看透射比、看自动变光明暗态与转换时间、配辅助工防护、复核面罩与保护片</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="404" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊接面罩遮光号 · 七步选择流程（先定工艺电流，再查下限、看标识、验面罩）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 认工艺与电流档</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">手弧焊 / 气保焊 / 氩弧焊</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">按铭牌与工艺卡定电流</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 查表 1 下限与推荐</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">GB 9448-2025 第 5.2.2 条</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">不宜低于下限值</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 看标准号与 W 标识</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">GB3609.1—2025 W10</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">标称号数由透射比算出</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="162" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="190" text-anchor="middle" class="lbl">④ 核对表 6 透射比</text>
+    <text x="660" y="210" text-anchor="middle" class="sub">10号 τV 0.0085%~0.023%</text>
+    <text x="660" y="226" text-anchor="middle" class="sub">蓝光与侧视片另有限值</text>
+  </g>
+  <g>
+    <rect x="300" y="162" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="190" text-anchor="middle" class="lbl">⑤ 自动变光看动态项</text>
+    <text x="400" y="210" text-anchor="middle" class="sub">明态/暗态、转换时间</text>
+    <text x="400" y="226" text-anchor="middle" class="sub">保持时间≥20ms、允差±1</text>
+  </g>
+  <g>
+    <rect x="40" y="162" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="190" text-anchor="middle" class="lbl">⑥ 辅助工与旁观者</text>
+    <text x="140" y="210" text-anchor="middle" class="sub">辅助工 1.2~4 号（附录 G）</text>
+    <text x="140" y="226" text-anchor="middle" class="sub">等距时与焊工同号</text>
+  </g>
+  <path d="M660 130 L660 162" class="arrow"/>
+  <path d="M560 202 L500 202" class="arrow"/>
+  <path d="M300 202 L240 202" class="arrow"/>
+
+  <g>
+    <rect x="40" y="274" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="302" text-anchor="middle" class="lbl">⑦ 复核面罩与保护片</text>
+    <text x="140" y="322" text-anchor="middle" class="sub">视窗≥90×40mm、宽≥210mm</text>
+    <text x="140" y="338" text-anchor="middle" class="sub">保护片 τV≥80.0%、无破损</text>
+  </g>
+  <g>
+    <rect x="300" y="274" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="302" text-anchor="middle" class="lbl">写入工艺卡并班前核对</text>
+    <text x="400" y="322" text-anchor="middle" class="sub">工艺 / 电流档 / 下限 / 实用</text>
+    <text x="400" y="338" text-anchor="middle" class="sub">一次只改一个变量</text>
+  </g>
+  <g>
+    <rect x="560" y="274" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="302" text-anchor="middle" class="lbl">烟尘与弧光分开管</text>
+    <text x="660" y="322" text-anchor="middle" class="sub">遮光片挡光，通风滤棉挡尘</text>
+    <text x="660" y="338" text-anchor="middle" class="sub">两者不可互相替代</text>
+  </g>
+  <path d="M140 242 L140 274" class="arrow"/>
+  <path d="M240 314 L300 314" class="arrow"/>
+  <path d="M500 314 L560 314" class="arrow"/>
+  <text x="400" y="388" text-anchor="middle" class="sub">依据：GB 9448-2025 第5.2.2条表1 · GB 3609.1-2025 表6/附录G · GB 3609.2-2025 第5.12/5.13条（数值以标准原文为准）</text>
+</svg>
