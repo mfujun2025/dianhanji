@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="t">
+  <title id="t">电焊机二次线选型七步流程</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="320" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">电焊机二次线选型 · 七步流程</text>
+  <g>
+    <rect x="40" y="60" width="105" height="80" rx="8" class="node"/>
+    <text x="92" y="88" text-anchor="middle" class="lbl">① 定环境</text>
+    <text x="92" y="108" text-anchor="middle" class="sub">潮湿/金属容器</text>
+    <text x="92" y="124" text-anchor="middle" class="sub">判危险程度</text>
+  </g>
+  <g>
+    <rect x="170" y="60" width="105" height="80" rx="8" class="node"/>
+    <text x="222" y="88" text-anchor="middle" class="lbl">② 选 YH 型</text>
+    <text x="222" y="108" text-anchor="middle" class="sub">防水橡套软电缆</text>
+    <text x="222" y="124" text-anchor="middle" class="sub">≤200V/400V 65℃</text>
+  </g>
+  <g>
+    <rect x="300" y="60" width="105" height="80" rx="8" class="node"/>
+    <text x="352" y="88" text-anchor="middle" class="lbl">③ 算截面</text>
+    <text x="352" y="108" text-anchor="middle" class="sub">电流密度 4~6</text>
+    <text x="352" y="124" text-anchor="middle" class="sub">次侧 4~10 A/mm²</text>
+  </g>
+  <g>
+    <rect x="430" y="60" width="105" height="80" rx="8" class="node-hl"/>
+    <text x="482" y="88" text-anchor="middle" class="lbl">④ 核 30m</text>
+    <text x="482" y="108" text-anchor="middle" class="sub">回路总长≤30m</text>
+    <text x="482" y="124" text-anchor="middle" class="sub">压降≤额定 5%</text>
+  </g>
+  <g>
+    <rect x="560" y="60" width="105" height="80" rx="8" class="node"/>
+    <text x="612" y="88" text-anchor="middle" class="lbl">⑤ 装保护器</text>
+    <text x="612" y="108" text-anchor="middle" class="sub">动作电阻≤200Ω</text>
+    <text x="612" y="124" text-anchor="middle" class="sub">IP2XC</text>
+  </g>
+  <g>
+    <rect x="220" y="180" width="105" height="80" rx="8" class="node"/>
+    <text x="272" y="208" text-anchor="middle" class="lbl">⑥ 核空载</text>
+    <text x="272" y="228" text-anchor="middle" class="sub">高危 48V</text>
+    <text x="272" y="244" text-anchor="middle" class="sub">低危 80V</text>
+  </g>
+  <g>
+    <rect x="350" y="180" width="105" height="80" rx="8" class="node-hl"/>
+    <text x="402" y="208" text-anchor="middle" class="lbl">⑦ 检回路</text>
+    <text x="402" y="228" text-anchor="middle" class="sub">夹工件本体</text>
+    <text x="402" y="244" text-anchor="middle" class="sub">禁钢筋替代</text>
+  </g>
+  <path class="arrow" d="M145,100 L170,100"/>
+  <path class="arrow" d="M275,100 L300,100"/>
+  <path class="arrow" d="M405,100 L430,100"/>
+  <path class="arrow" d="M535,100 L560,100"/>
+  <path class="arrow" d="M612,140 L612,160 L272,160 L272,180"/>
+  <path class="arrow" d="M325,220 L350,220"/>
+</svg>
