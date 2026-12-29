@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-labelledby="t">
+  <title id="t">焊接噪声控制七步流程：拆设备/人员/厂界三口径、按电流分档核声功率级限值、按 GB/T 13165 测定、对照 8h 接触限值 85 dB(A)、判定噪声作业并分级、选配护听器、做车间降噪与轮岗</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="400" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">焊接噪声 · 七步判定与防护路径（先拆三口径，再设备→岗位→护听器→车间）</text>
+
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 拆三条口径</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">设备 / 人员 / 厂界</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">声功率级 / 8h 等效 / 厂界排放</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 核设备声功率级限值</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">GB/T 8118 表1 70~97 dB</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">按额定电流分档 · 带风机+3~5dB</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 按 GB/T 13165 测定</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">简易法声功率级</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">背景差 ≥3dB · 测点 4~14</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 对照 8h 接触限值</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">GBZ 2.2 表9 = 85 dB(A)</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">≥80 进噪声作业</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 判定并分级</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">GBZ/T 229.4 表1 Ⅰ~Ⅳ级</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">85/90/95/100 四档</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 选配护听器</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">GB 23466-2025 现行</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">单件降到 70~80dB · 组合+5dB</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <g>
+    <rect x="40" y="300" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="328" text-anchor="middle" class="lbl">⑦ 车间降噪与轮岗</text>
+    <text x="140" y="348" text-anchor="middle" class="sub">隔声/消声/吸声/隔振</text>
+    <text x="140" y="364" text-anchor="middle" class="sub">轮岗 · 复测岗位与厂界</text>
+  </g>
+  <path d="M140 268 L140 300" class="arrow"/>
+
+  <g>
+    <rect x="300" y="300" width="460" height="80" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="315" y="320" style="font:700 12px system-ui;fill:#e67e22">⚠ 三条口径不可互替 · 国标原文保留</text>
+    <text x="315" y="338" class="sub">设备 70~97 dB（声功率级）/ 岗位 85 dB(A)（8h 等效）/ 厂界 GB 12348 表1 昼夜分档</text>
+    <text x="315" y="356" class="sub">护听器 GB/T 23466-2009 → GB 23466-2025（2026-09-01 实施、强标）；GB 15579.1 无噪声条款勿误引</text>
+  </g>
+</svg>
