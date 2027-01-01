@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-labelledby="t">
+  <title id="t">电焊机耗电量核算七步流程：看铭牌输入参数、按负载持续率折算 I₁eff、算空载段功率、对照能效等级、按工况估算日耗电量、按分时电价与力调算电费、做省电改进</title>
+  <style>
+    .bg { fill: #f5f7fa; }
+    .node { fill: #ffffff; stroke: #C0392B; stroke-width: 2; }
+    .node-hl { fill: #fff5f5; stroke: #C0392B; stroke-width: 2.5; }
+    .lbl { font: 600 13px system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; fill: #2c3e50; }
+    .sub { font: 11px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #5d6d7e; }
+    .arrow { stroke: #C0392B; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L5,3 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="800" height="400" class="bg"/>
+  <text x="400" y="28" text-anchor="middle" style="font:700 14px system-ui;fill:#2c3e50">电焊机耗电量 · 七步核算路径（铭牌→折算→空载→能效→算例→电费→省电）</text>
+
+  <!-- Row 1: 3 nodes -->
+  <g>
+    <rect x="40" y="50" width="200" height="80" rx="8" class="node-hl"/>
+    <text x="140" y="78" text-anchor="middle" class="lbl">① 看铭牌输入参数</text>
+    <text x="140" y="98" text-anchor="middle" class="sub">U₁ / I₁max / I₁eff（GB/T 15579.1）</text>
+    <text x="140" y="114" text-anchor="middle" class="sub">铭牌没有 kW，别按瓦数估</text>
+  </g>
+  <g>
+    <rect x="300" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="78" text-anchor="middle" class="lbl">② 按负载持续率折算</text>
+    <text x="400" y="98" text-anchor="middle" class="sub">I₁eff=√(I₁²X+I₀²(1−X)) 3.1.33</text>
+    <text x="400" y="114" text-anchor="middle" class="sub">全周期 10 min（3.1.37）</text>
+  </g>
+  <g>
+    <rect x="560" y="50" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="78" text-anchor="middle" class="lbl">③ 单独算空载段</text>
+    <text x="660" y="98" text-anchor="middle" class="sub">GB/T 8118 6.6 空载电流 ≤10%</text>
+    <text x="660" y="114" text-anchor="middle" class="sub">附录 M 闲置功率三档测量</text>
+  </g>
+  <path d="M240 90 L300 90" class="arrow"/>
+  <path d="M500 90 L560 90" class="arrow"/>
+
+  <!-- Row 2: 3 nodes -->
+  <g>
+    <rect x="560" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="660" y="216" text-anchor="middle" class="lbl">④ 对照能效等级</text>
+    <text x="660" y="236" text-anchor="middle" class="sub">GB 28736-2019 表1~表4/表6</text>
+    <text x="660" y="252" text-anchor="middle" class="sub">能效标识 2024-06-01 起强制</text>
+  </g>
+  <g>
+    <rect x="300" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="400" y="216" text-anchor="middle" class="lbl">⑤ 算日耗电量</text>
+    <text x="400" y="236" text-anchor="middle" class="sub">W = P₁×t焊 + P₀×t空载</text>
+    <text x="400" y="252" text-anchor="middle" class="sub">示例：82 度/天（60% 工况）</text>
+  </g>
+  <g>
+    <rect x="40" y="188" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="216" text-anchor="middle" class="lbl">⑥ 折成电费</text>
+    <text x="140" y="236" text-anchor="middle" class="sub">当地分时电价 · 峰谷差一倍</text>
+    <text x="140" y="252" text-anchor="middle" class="sub">力调电费 · 需量费别漏</text>
+  </g>
+  <path d="M660 130 L660 188" class="arrow"/>
+  <path d="M560 228 L500 228" class="arrow"/>
+  <path d="M300 228 L240 228" class="arrow"/>
+
+  <!-- Row 3: 1 node + notes -->
+  <g>
+    <rect x="40" y="300" width="200" height="80" rx="8" class="node"/>
+    <text x="140" y="328" text-anchor="middle" class="lbl">⑦ 省电改进</text>
+    <text x="140" y="348" text-anchor="middle" class="sub">管空载 · 错峰 · 选能效标识</text>
+    <text x="140" y="364" text-anchor="middle" class="sub">工艺降耗 · 维护保效率</text>
+  </g>
+  <path d="M140 268 L140 300" class="arrow"/>
+
+  <g>
+    <rect x="300" y="300" width="460" height="80" rx="10" fill="#fff8f0" stroke="#e67e22" stroke-width="2"/>
+    <text x="315" y="320" style="font:700 12px system-ui;fill:#e67e22">⚠ 三条口径勿混 · 数值标注来源</text>
+    <text x="315" y="338" class="sub">折算公式与全周期 10 min 出自 GB/T 15579.1-2024 3.1.33/3.1.37；空载限值出自 GB/T 8118-2010 6.6</text>
+    <text x="315" y="356" class="sub">厂商对照（BX1-400 vs 逆变 228W）与电价数据点均标注口径、不作国标依据；GB 28736 修订中(20261404-Q-469)</text>
+  </g>
+</svg>
